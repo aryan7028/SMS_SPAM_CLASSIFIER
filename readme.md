@@ -41,6 +41,7 @@ An end-to-end Machine Learning project that classifies SMS messages as **Spam** 
 ## Results
 
 The model was trained on a publicly available SMS Spam Collection dataset and achieved strong performance using TF-IDF features and Multinomial Naive Bayes.
+Accuracy Score = 0.97 with Precison = 1
 
 ## Project Structure
 
